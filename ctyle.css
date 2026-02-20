@@ -1,0 +1,122 @@
+body {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(223, 241, 231);
+    padding: 30px;
+}
+
+
+
+
+
+.contact-form {
+    background-color: white;
+    padding: 24px;
+    width: 50%;
+    display: flex;
+    border-radius: 20px;
+    flex-direction: column;
+    gap: 20px;
+}
+
+@media (min-width: 755.1px) {
+    .full-name {
+        display: flex;
+        width: 100%;
+        gap: 15px;
+    }
+}
+
+@media (max-width: 755px) {
+    .full-name {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        gap: 15px;
+    }
+}
+
+.first-name,
+.last-name,
+.email,
+.message {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 10px;
+}
+
+
+.first-name :hover,
+.last-name :hover,
+.email :hover,
+.message :hover {
+    cursor: pointer;
+    border-color: rgb(120, 135, 127);
+}
+
+input {
+    border-radius: 12px;
+    padding: 10px;
+    border: 1px solid rgb(171, 169, 169);
+}
+
+.radio-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.radio-cont {
+    display: flex;
+    gap: 20px;
+}
+
+.general,
+.support {
+    width: 100%;
+    border-radius: 12px;
+    padding: 10px;
+    border: 1px solid rgb(171, 169, 169);
+}
+
+
+.message textarea {
+    height: 100px;
+    resize: none;
+    border-radius: 12px;
+}
+
+.focus input:focus,
+.focus textarea:focus {
+    outline: rgb(23, 101, 23) solid 1px;
+}
+
+
+.submit button {
+    width: 100%;
+    padding: 10px;
+    border-radius: 12px;
+    border: none;
+    background-color: hsl(169, 82%, 27%);
+    color: white;
+    font-size: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.15s ease-in-out;
+    cursor: pointer;
+}
+
+
+.submit button:hover {
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.5);
+    transform: scale(1.01);
+}
+
+.submit button:active {
+    transform: scale(0.999999999999);
+}

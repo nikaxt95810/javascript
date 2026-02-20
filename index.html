@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="./ctyle.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+</head>
+
+<body>
+    <section class="contact-form">
+        <div>
+            <h1>Contact us</h1>
+        </div>
+        <div class="full-name">
+            <div class="first-name focus">
+                <label for="name">First Name</label>
+                <input type="text" id="first-name" placeholder="შეიყვანეთ სახელი" />
+            </div>
+            <div class="last-name focus">
+                <label for="last-name">Last Name</label>
+                <input type="text" id="last-name" placeholder="შეიყვანეთ გვარი" />
+            </div>
+        </div>
+
+        <div class="email focus">
+            <label for="email">Email</label>
+            <input type="text" id="email" placeholder="შეიყვანეთ ემაილი" />
+        </div>
+
+        <div class="radio-container">
+
+            <h4>Query Type</h4>
+            <div class="radio-cont">
+                <div class="general">
+                    <input type="radio" name="Query Type" id="enquery" />
+                    <label for="enquery">General Enquery</label>
+                </div>
+                <div class="support">
+                    <input type="radio" name="support" id="support" />
+                    <label for="support">Support Request</label>
+                </div>
+            </div>
+        </div>
+
+        <div class="message focus">
+            <label for="message">Message</label>
+            <textarea name="message" placeholder="შეიყვანეთ თქვენი მესიჯი"></textarea>
+        </div>
+
+        <div class="submit">
+            <button type="submit" id="submit">Submit</button>
+        </div>
+
+    </section>
+</body>
+<script src="script.js"></script>
+
+</html>
